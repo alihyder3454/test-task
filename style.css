@@ -1,0 +1,51 @@
+body{
+    background-color: #210335;
+}
+
+
+.ok{background-color: blueviolet;
+height: 150px;}
+.hellow{
+    font-size: 40px;
+    color: white;
+}
+.hero{
+    color:white;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+}
+.card{
+    display: inline-block;
+    height: 400px;
+    margin: 10px;
+
+    background-color: #b167e9;
+
+}
+.card-img-top{height: 220px;}
+footer{
+    margin-top: 10px;
+    background-color: rgb(24, 187, 32);
+    height: 40px;
+}
+h2{color:white;}
+.active{background-color: aqua;
+border-radius: 10px;
+}
+.hellow1{
+    font-size: 40px;
+    color: white;
+    font-family: 'Times New Roman', Times, serif;
+    
+}
+img{
+    width: 60px;
+    height: 40px;
+    border-radius: 10px;
+}
+iframe{border-radius: 10px;}
+form{display: inline;
+    
+color: white;
+padding-bottom: 10px;
+margin: 10px;
+}
